@@ -1,9 +1,9 @@
 cask "xrose" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.2"
-  sha256 arm:   "724d6a68c4eb556bfe1c165fef9d123ff230a9603f1c1ec555b34222c995df06",
-         intel: "50521544d3e5b99fc694785f47ff66dd5bdea58cfbb23d50d7d4cf8941faf220"
+  version "0.4.3"
+  sha256 arm:   "a6124bedc24fb3d711affbc6176720ddf92e6f8573aedfe151b9aa800a062b6a",
+         intel: "680ddba73b8f16a2561f554e619e54dc8f057a06b656d1063fdd2553337c1ee8"
 
   url "https://github.com/zuoxinyu/xrose/releases/download/v#{version}/Xrose-#{version}-macos-#{arch}-full.dmg"
   name "Xrose"
